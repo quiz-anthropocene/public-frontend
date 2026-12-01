@@ -20,10 +20,10 @@ quiz_per_language_count:
   total: 5
 - language: GERMAN
   total: 1
-question_answer_count: 976094
-quiz_answer_count: 72435
-question_answer_count_last_30_days: 3199
-quiz_answer_count_last_30_days: 258
+question_answer_count: 976118
+quiz_answer_count: 72436
+question_answer_count_last_30_days: 3223
+quiz_answer_count_last_30_days: 259
 category_count: 8
 tag_count: 242
 question_feedback_count: 10986
