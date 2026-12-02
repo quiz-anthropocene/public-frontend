@@ -20,15 +20,15 @@ quiz_per_language_count:
   total: 5
 - language: GERMAN
   total: 1
-question_answer_count: 976140
-quiz_answer_count: 72437
-question_answer_count_last_30_days: 3136
-quiz_answer_count_last_30_days: 250
+question_answer_count: 976173
+quiz_answer_count: 72440
+question_answer_count_last_30_days: 3169
+quiz_answer_count_last_30_days: 253
 category_count: 8
 tag_count: 242
-question_feedback_count: 10986
-quiz_feedback_count: 2074
+question_feedback_count: 11007
+quiz_feedback_count: 2075
 contribution_count: 887
-question_feedback_count_last_30_days: 20
-quiz_feedback_count_last_30_days: 19
+question_feedback_count_last_30_days: 41
+quiz_feedback_count_last_30_days: 20
 contribution_count_last_30_days: 4
